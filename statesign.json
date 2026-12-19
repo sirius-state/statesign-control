@@ -20,5 +20,5 @@
   "protections": true,
 
   "_aide_5_compteur": "COMPTEUR EN LIGNE. Colle ici l'adresse de ton Worker Cloudflare (https://statesign-compteur.....workers.dev). Les Réglages de l'app affichent alors le point vert avec le nombre de personnes en ligne. Laisse \"\" pour couper le compteur.",
-  "compteur_url": ""
+  "compteur_url": "https://statesign-compteur.sirius-state.workers.dev"
 }
