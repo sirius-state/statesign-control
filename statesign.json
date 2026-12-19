@@ -16,7 +16,7 @@
   "message_texte": "Nouvelle version disponible sur le Discord !",
   "message_lien": "",
 
-  "_aide_4_protections": "PROTECTIONS. Laisse true. Mets false seulement si des utilisateurs sont bloqués à tort par l'anti-modification ou l'anti-espionnage (codes SS-INT et SS-DBG) : ça les coupe sans recompiler. Le blocage VPN reste toujours actif.",
+  "_aide_4_protections": "PROTECTIONS. Laisse true. Mets false seulement si des utilisateurs sont bloqués à tort alors que leur iPhone est normal : ça coupe les protections sans recompiler. Le blocage VPN reste toujours actif.",
   "protections": true,
 
   "_aide_5_compteur": "COMPTEUR EN LIGNE. Colle ici l'adresse de ton Worker Cloudflare (https://statesign-compteur.....workers.dev). Les Réglages de l'app affichent alors le point vert avec le nombre de personnes en ligne. Laisse \"\" pour couper le compteur.",
