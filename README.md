@@ -13,9 +13,7 @@ Les explications de chaque réglage sont dans le fichier lui-même (lignes `_aid
 |------|---------------|
 | SS-OFF-01 | Bloqué à distance (`bloquer_tout`) |
 | SS-MAJ-01 | Version trop vieille (`build_minimum`) |
-| SS-INT-01 à 04 | Copie de l'app modifiée ou dylib ajoutée |
-| SS-DBG-01 / 02 | Débogueur ou Frida détecté |
-| SS-VPN-01, SS-PRX-02 / 03 | VPN ou proxy actif |
+| SS-E.. | Accès bloqué par sécurité : la personne doit contacter le support sur Discord |
 
 ## Sans Internet
 L'app garde la dernière réponse reçue. Si elle n'a jamais rien reçu, elle fonctionne normalement.
