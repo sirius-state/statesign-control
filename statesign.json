@@ -6,12 +6,12 @@
   "texte_blocage": "StateSign est en maintenance. Reviens un peu plus tard.",
 
   "_aide_2_mise_a_jour": "FORCER LA MISE À JOUR. Mets dans build_minimum le numéro du build Codemagic (le #) de ta nouvelle version : tous les builds plus anciens seront bloqués avec un bouton qui ouvre lien_mise_a_jour (doit commencer par https://). Laisse 0 pour ne rien bloquer. Ce nombre s'écrit sans guillemets.",
-  "build_minimum": 0,
-  "texte_mise_a_jour": "Une nouvelle version de StateSign est disponible. Télécharge-la pour continuer.",
-  "lien_mise_a_jour": "https://discord.gg/TON-LIEN",
+  "build_minimum": 30,
+  "texte_mise_a_jour": "Cette version de StateSign n'est plus prise en charge. Réinstalle la nouvelle version sur statesign.net pour continuer.",
+  "lien_mise_a_jour": "https://statesign.net",
 
   "_aide_3_message": "MESSAGE À TOUS. Mets message_actif sur true pour afficher un bandeau en bas de l'app. Chaque utilisateur peut le fermer, il revient seulement si tu changes le titre ou le texte. message_lien est facultatif (bouton OUVRIR, doit commencer par https://), laisse \"\" pour ne pas mettre de bouton.",
-  "message_actif": true,
+  "message_actif": false,
   "message_titre": "Nouvelle version",
   "message_texte": "Une nouvelle version de StateSign est disponible. Réinstalle-la sur statesign.net.",
   "message_lien": "https://statesign.net",
