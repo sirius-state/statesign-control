@@ -11,10 +11,10 @@
   "lien_mise_a_jour": "https://discord.gg/TON-LIEN",
 
   "_aide_3_message": "MESSAGE À TOUS. Mets message_actif sur true pour afficher un bandeau en bas de l'app. Chaque utilisateur peut le fermer, il revient seulement si tu changes le titre ou le texte. message_lien est facultatif (bouton OUVRIR, doit commencer par https://), laisse \"\" pour ne pas mettre de bouton.",
-  "message_actif": false,
-  "message_titre": "Info",
-  "message_texte": "Nouvelle version disponible sur le Discord !",
-  "message_lien": "",
+  "message_actif": true,
+  "message_titre": "Nouvelle version",
+  "message_texte": "Une nouvelle version de StateSign est disponible. Réinstalle-la sur statesign.net.",
+  "message_lien": "https://statesign.net",
 
   "_aide_4_protections": "PROTECTIONS. Laisse true. Mets false seulement si des utilisateurs sont bloqués à tort alors que leur iPhone est normal : ça coupe les protections sans recompiler. Le blocage VPN reste toujours actif.",
   "protections": true,
