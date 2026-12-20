@@ -6,7 +6,7 @@
   "texte_blocage": "StateSign est en maintenance. Reviens un peu plus tard.",
 
   "_aide_2_mise_a_jour": "FORCER LA MISE À JOUR. Mets dans build_minimum le numéro du build Codemagic (le #) de ta nouvelle version : tous les builds plus anciens seront bloqués avec un bouton qui ouvre lien_mise_a_jour (doit commencer par https://). Laisse 0 pour ne rien bloquer. Ce nombre s'écrit sans guillemets.",
-  "build_minimum": 30,
+  "build_minimum": 32,
   "texte_mise_a_jour": "Cette version de StateSign n'est plus prise en charge. Réinstalle la nouvelle version sur statesign.net pour continuer.",
   "lien_mise_a_jour": "https://statesign.net",
 
