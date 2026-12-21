@@ -1,7 +1,7 @@
 {
   "_LIS_MOI": "Fichier de contrôle de StateSign. L'app le relit à chaque ouverture et toutes les 5 minutes (GitHub peut mettre jusqu'à 5 minutes à prendre ta modification). Pour modifier : clique sur le crayon, change les valeurs, puis Commit changes. Les lignes qui commencent par _aide sont des explications, l'app les ignore. Garde bien les guillemets, les virgules en fin de ligne et true/false en minuscules sans guillemets.",
   "_aide_1_blocage": "TOUT BLOQUER. Mets true pour bloquer StateSign pour tout le monde, false pour rouvrir. texte_blocage = le message affiché sur l'écran de blocage.",
-  "bloquer_tout": true,
+  "bloquer_tout": false,
   "texte_blocage": "StateSign est en maintenance. Reviens un peu plus tard.",
   "_aide_2_mise_a_jour": "FORCER LA MISE À JOUR. Mets dans build_minimum le numéro du build Codemagic (le #) de ta nouvelle version : tous les builds plus anciens seront bloqués avec un bouton qui ouvre lien_mise_a_jour (doit commencer par https://). Laisse 0 pour ne rien bloquer. texte_mise_a_jour = texte vu par les versions avant 1.3 (toutes les langues à la suite). Depuis la 1.3, l'écran a des drapeaux et lit textes_mise_a_jour, nouveautes et corrections dans la langue choisie.",
   "build_minimum": 34,
