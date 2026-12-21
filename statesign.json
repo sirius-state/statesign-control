@@ -1,24 +1,146 @@
 {
   "_LIS_MOI": "Fichier de contrôle de StateSign. L'app le relit à chaque ouverture et toutes les 5 minutes (GitHub peut mettre jusqu'à 5 minutes à prendre ta modification). Pour modifier : clique sur le crayon, change les valeurs, puis Commit changes. Les lignes qui commencent par _aide sont des explications, l'app les ignore. Garde bien les guillemets, les virgules en fin de ligne et true/false en minuscules sans guillemets.",
-
   "_aide_1_blocage": "TOUT BLOQUER. Mets true pour bloquer StateSign pour tout le monde, false pour rouvrir. texte_blocage = le message affiché sur l'écran de blocage.",
   "bloquer_tout": false,
   "texte_blocage": "StateSign est en maintenance. Reviens un peu plus tard.",
-
-  "_aide_2_mise_a_jour": "FORCER LA MISE À JOUR. Mets dans build_minimum le numéro du build Codemagic (le #) de ta nouvelle version : tous les builds plus anciens seront bloqués avec un bouton qui ouvre lien_mise_a_jour (doit commencer par https://). Laisse 0 pour ne rien bloquer. Ce nombre s'écrit sans guillemets.",
-  "build_minimum": 32,
-  "texte_mise_a_jour": "Cette version de StateSign n'est plus prise en charge. Réinstalle la nouvelle version sur statesign.net pour continuer.",
+  "_aide_2_mise_a_jour": "FORCER LA MISE À JOUR. Mets dans build_minimum le numéro du build Codemagic (le #) de ta nouvelle version : tous les builds plus anciens seront bloqués avec un bouton qui ouvre lien_mise_a_jour (doit commencer par https://). Laisse 0 pour ne rien bloquer. texte_mise_a_jour = texte vu par les versions avant 1.3 (toutes les langues à la suite). Depuis la 1.3, l'écran a des drapeaux et lit textes_mise_a_jour, nouveautes et corrections dans la langue choisie.",
+  "build_minimum": 34,
+  "texte_mise_a_jour": "🇫🇷 Nouvelle version 1.3 obligatoire. Nouveau : 8 thèmes premium, drapeaux pour les langues, import du certificat en zip (plusieurs certificats). Corrigé : vérification du certificat et onglet Certificats. Télécharge-la sur statesign.net.\n\n🇬🇧 New version 1.3 required. New: 8 premium themes, language flags, certificate zip import (multiple certificates). Fixed: certificate check and Certificates tab. Download it on statesign.net.\n\n🇪🇸 Nueva versión 1.3 obligatoria. Nuevo: 8 temas premium, banderas de idiomas, importar el certificado en zip (varios certificados). Corregido: verificación del certificado y pestaña Certificados. Descárgala en statesign.net.\n\n🇮🇹 Nuova versione 1.3 obbligatoria. Novità: 8 temi premium, bandiere delle lingue, importazione del certificato in zip (più certificati). Corretto: verifica del certificato e scheda Certificati. Scaricala su statesign.net.\n\n🇩🇪 Neue Version 1.3 erforderlich. Neu: 8 Premium-Designs, Sprachflaggen, Zertifikat-Import als Zip (mehrere Zertifikate). Behoben: Zertifikatsprüfung und Tab Zertifikate. Lade sie auf statesign.net herunter.\n\n🇵🇹 Nova versão 1.3 obrigatória. Novo: 8 temas premium, bandeiras dos idiomas, importar o certificado em zip (vários certificados). Corrigido: verificação do certificado e separador Certificados. Descarrega-a em statesign.net.\n\n🇹🇷 Yeni 1.3 sürümü zorunlu. Yeni: 8 premium tema, dil bayrakları, zip ile sertifika içe aktarma (birden fazla sertifika). Düzeltildi: sertifika doğrulama ve Sertifikalar sekmesi. statesign.net üzerinden indir.\n\n🇸🇦 الإصدار الجديد 1.3 إلزامي. الجديد: 8 سمات فاخرة، أعلام اللغات، استيراد الشهادة بملف zip (عدة شهادات). تم إصلاح: التحقق من الشهادة وقسم الشهادات. حمّله من statesign.net.\n\n🇲🇦 خاصك النسخة الجديدة 1.3. الجديد: 8 ديال الثيمات بريميوم، الأعلام ديال اللغات، تزيد الشهادة ب zip (بزاف ديال الشهادات). تصلح: التحقق من الشهادة والقسم ديال الشهادات. حمّلها من statesign.net.\n\n🇨🇳 必须更新到新版本 1.3。新功能：8 款高级主题、语言旗帜、以 zip 导入证书（支持多个证书）。修复：证书验证和证书页面。请在 statesign.net 下载。",
+  "version_mise_a_jour": "1.3",
+  "textes_mise_a_jour": {
+    "fr": "Cette version n'est plus prise en charge. Télécharge la version 1.3 sur statesign.net pour continuer.",
+    "en": "This version is no longer supported. Download version 1.3 on statesign.net to continue.",
+    "es": "Esta versión ya no es compatible. Descarga la versión 1.3 en statesign.net para continuar.",
+    "it": "Questa versione non è più supportata. Scarica la versione 1.3 su statesign.net per continuare.",
+    "de": "Diese Version wird nicht mehr unterstützt. Lade Version 1.3 auf statesign.net herunter, um weiterzumachen.",
+    "pt": "Esta versão já não é suportada. Descarrega a versão 1.3 em statesign.net para continuar.",
+    "tr": "Bu sürüm artık desteklenmiyor. Devam etmek için 1.3 sürümünü statesign.net üzerinden indir.",
+    "ar": "هذا الإصدار لم يعد مدعومًا. حمّل الإصدار 1.3 من statesign.net للمتابعة.",
+    "ary": "هاد النسخة ما بقاتش خدامة. حمّل النسخة 1.3 من statesign.net باش تكمل.",
+    "zh": "此版本已不再支持。请在 statesign.net 下载 1.3 版本以继续使用。"
+  },
+  "nouveautes": {
+    "fr": [
+      "8 thèmes premium au choix dans Réglages (Noir, Or, Rubis, Améthyste, Émeraude, Arabe, Espagne, Italie)",
+      "Drapeaux à côté de chaque langue",
+      "Import du certificat en zip, avec plusieurs certificats dans le même zip",
+      "Mot de passe trouvé automatiquement dans le zip",
+      "Écran de mise à jour dans ta langue"
+    ],
+    "en": [
+      "8 premium themes in Settings (Black, Gold, Ruby, Amethyst, Emerald, Arabic, Spain, Italy)",
+      "Flags next to each language",
+      "Certificate zip import, with several certificates in one zip",
+      "Password found automatically in the zip",
+      "Update screen in your language"
+    ],
+    "es": [
+      "8 temas premium en Ajustes",
+      "Banderas junto a cada idioma",
+      "Importar el certificado en zip, con varios certificados en el mismo zip",
+      "Contraseña encontrada automáticamente en el zip",
+      "Pantalla de actualización en tu idioma"
+    ],
+    "it": [
+      "8 temi premium nelle Impostazioni",
+      "Bandiere accanto a ogni lingua",
+      "Importazione del certificato in zip, con più certificati nello stesso zip",
+      "Password trovata automaticamente nello zip",
+      "Schermata di aggiornamento nella tua lingua"
+    ],
+    "de": [
+      "8 Premium-Designs in den Einstellungen",
+      "Flaggen neben jeder Sprache",
+      "Zertifikat-Import als Zip, mit mehreren Zertifikaten in einem Zip",
+      "Passwort wird automatisch im Zip gefunden",
+      "Update-Bildschirm in deiner Sprache"
+    ],
+    "pt": [
+      "8 temas premium nas Definições",
+      "Bandeiras ao lado de cada idioma",
+      "Importar o certificado em zip, com vários certificados no mesmo zip",
+      "Palavra-passe encontrada automaticamente no zip",
+      "Ecrã de atualização no teu idioma"
+    ],
+    "tr": [
+      "Ayarlarda 8 premium tema",
+      "Her dilin yanında bayrak",
+      "Zip ile sertifika içe aktarma, aynı zip içinde birden fazla sertifika",
+      "Şifre zip içinde otomatik bulunur",
+      "Güncelleme ekranı senin dilinde"
+    ],
+    "ar": [
+      "8 سمات فاخرة في الإعدادات",
+      "أعلام بجانب كل لغة",
+      "استيراد الشهادة بملف zip، مع عدة شهادات في نفس الملف",
+      "العثور على كلمة المرور تلقائيًا داخل الملف",
+      "شاشة التحديث بلغتك"
+    ],
+    "ary": [
+      "8 ديال الثيمات بريميوم فالإعدادات",
+      "علم حدا كل لغة",
+      "تزيد الشهادة ب zip، وبزاف ديال الشهادات فنفس ال zip",
+      "المودپاس كيتلقى بوحدو فال zip",
+      "شاشة التحديث بلغتك"
+    ],
+    "zh": [
+      "设置中有 8 款高级主题",
+      "每种语言旁边显示国旗",
+      "以 zip 导入证书，同一个 zip 可包含多个证书",
+      "自动在 zip 中找到密码",
+      "更新页面使用你的语言"
+    ]
+  },
+  "corrections": {
+    "fr": [
+      "La vérification du certificat qui ne marchait pas",
+      "Onglet Certificats refait et plus clair"
+    ],
+    "en": [
+      "Certificate check that did not work",
+      "Certificates tab redone and clearer"
+    ],
+    "es": [
+      "La verificación del certificado que no funcionaba",
+      "Pestaña Certificados rehecha y más clara"
+    ],
+    "it": [
+      "La verifica del certificato che non funzionava",
+      "Scheda Certificati rifatta e più chiara"
+    ],
+    "de": [
+      "Zertifikatsprüfung, die nicht funktionierte",
+      "Tab Zertifikate neu gestaltet und übersichtlicher"
+    ],
+    "pt": [
+      "A verificação do certificado que não funcionava",
+      "Separador Certificados refeito e mais claro"
+    ],
+    "tr": [
+      "Çalışmayan sertifika doğrulaması",
+      "Sertifikalar sekmesi yenilendi ve daha net"
+    ],
+    "ar": [
+      "التحقق من الشهادة الذي لم يكن يعمل",
+      "قسم الشهادات أُعيد تصميمه وأصبح أوضح"
+    ],
+    "ary": [
+      "التحقق من الشهادة اللي ما كانش خدام",
+      "القسم ديال الشهادات تعاود وولا واضح"
+    ],
+    "zh": [
+      "修复无法使用的证书验证",
+      "证书页面重新设计，更清晰"
+    ]
+  },
   "lien_mise_a_jour": "https://statesign.net",
-
   "_aide_3_message": "MESSAGE À TOUS. Mets message_actif sur true pour afficher un bandeau en bas de l'app. Chaque utilisateur peut le fermer, il revient seulement si tu changes le titre ou le texte. message_lien est facultatif (bouton OUVRIR, doit commencer par https://), laisse \"\" pour ne pas mettre de bouton.",
   "message_actif": false,
   "message_titre": "Nouvelle version",
   "message_texte": "Une nouvelle version de StateSign est disponible. Réinstalle-la sur statesign.net.",
   "message_lien": "https://statesign.net",
-
   "_aide_4_protections": "PROTECTIONS. Laisse true. Mets false seulement si des utilisateurs sont bloqués à tort alors que leur iPhone est normal : ça coupe les protections sans recompiler. Le blocage VPN reste toujours actif.",
   "protections": true,
-
   "_aide_5_compteur": "COMPTEUR EN LIGNE. Colle ici l'adresse de ton Worker Cloudflare (https://statesign-compteur.....workers.dev). Les Réglages de l'app affichent alors le point vert avec le nombre de personnes en ligne. Laisse \"\" pour couper le compteur.",
   "compteur_url": "https://statesign-compteur.sirius-state.workers.dev"
 }
